@@ -3,54 +3,71 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>8dot media</title>
+  <title>8dot media — independent media. multiple worlds.</title>
+  <meta name="description" content="8dot media is an independent media group. Music, culture, and the internet — one index, multiple worlds.">
+  <link rel="canonical" href="https://8dotmedia.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://8dotmedia.com/">
+  <meta property="og:title" content="8dot media">
+  <meta property="og:description" content="independent media. multiple worlds.">
+  <meta property="og:image" content="https://8dotmedia.com/logo.png">
+  <meta name="theme-color" content="#101010">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <nav>
-    <img src="logo.png" alt="8dot media" class="nav-logo">
-  </nav>
+<header class="masthead">
+  <div class="dots" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="hot"></i>
+  </div>
+  <p class="mast-label">8dot media <span aria-hidden="true">·</span> est. atx</p>
+</header>
 
-  <header>
-    <img src="logo.png" alt="8dot media" class="hero-logo">
-    <p class="tagline">independent media. multiple worlds.</p>
-  </header>
+<section class="hero">
+  <h1>independent<br>media.<br><em>multiple<br>worlds.</em></h1>
+</section>
 
-  <section id="brands">
-    <h2>Brands</h2>
-    <div class="brand-grid">
+<main class="index" aria-label="The index">
+  <p class="index-label">the index</p>
 
-      <a href="https://superfucked.xyz" class="brand-card" target="_blank">
-        <div class="brand-dot" style="background:#CC2200;"></div>
-        <div class="brand-info">
-          <p class="brand-name">Superfucked</p>
-          <p class="brand-desc">Hard groove · chaos · gaming</p>
-        </div>
-        <span class="arrow">→</span>
-      </a>
+  <a class="entry" href="https://superfucked.xyz">
+    <span class="no">001</span>
+    <span class="name">superfucked</span>
+    <span class="meta"><span class="status st-soon">soon</span><span class="what">hard groove · lifestyle</span></span>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
 
-      <div class="brand-card coming">
-        <div class="brand-dot"></div>
-        <div class="brand-info">
-          <p class="brand-name">Next Brand</p>
-          <p class="brand-desc">Something is coming.</p>
-        </div>
-      </div>
+  <a class="entry" href="https://killswitch-gg.pages.dev">
+    <span class="no">002</span>
+    <span class="name">killswitch</span>
+    <span class="meta"><span class="status st-beta">beta</span><span class="what">game servers · no lag, no mercy</span></span>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
 
-    </div>
-  </section>
+  <a class="entry" href="https://vivid.8dotmedia.com">
+    <span class="no">003</span>
+    <span class="name">vivid archive</span>
+    <span class="meta"><span class="status st-live">live</span><span class="what">art · instant downloads</span></span>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
 
-  <section id="about">
-    <h2>About</h2>
-    <p>8dot media is an independent media group building brands at the intersection of music, culture, and the internet. We keep it small. We keep it real.</p>
-  </section>
+  <div class="entry redacted" aria-label="Entry 004: redacted">
+    <span class="no">004</span>
+    <span class="name"><span class="bar">the mongol</span> <span class="bar">empire</span></span>
+    <span class="meta"><span class="status st-red">[redacted]</span><span class="what">&nbsp;</span></span>
+  </div>
+</main>
 
-  <footer>
-    <p>© 8dot media · <a href="mailto:contact@8dotmedia.com">contact@8dotmedia.com</a></p>
-  </footer>
+<footer class="foot">
+  <p class="foot-line"><a href="mailto:contact@8dotmedia.com">contact@8dotmedia.com</a></p>
+  <p class="foot-fine">© 8dot media · no mission statement survives contact with the work</p>
+  <div class="dots small" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="hot"></i>
+  </div>
+</footer>
 
 </body>
 </html>
