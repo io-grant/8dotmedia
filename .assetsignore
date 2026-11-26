@@ -8,3 +8,5 @@ wrangler.jsonc
 wrangler.toml
 .dev.vars*
 .env*
+qa-honesty.sh
+README.md
